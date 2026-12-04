@@ -19,11 +19,11 @@ Script em Bash desenvolvido durante os estudos e exercícios práticos das aulas
 ## Como usar
 
 chmod +x attackSimRedeInteira.sh
-sudo ./attackSimRedeInteira.sh <IP_da_rede> <Porta1> <Porta2> [PortaFinal]
+sudo ./knock_knock.sh <IP_da_rede> <Porta1> <Porta2> [PortaFinal]
 
 ### Exemplo
 
-sudo ./attackSimRedeInteira.sh 192.168.0 80 8080 1337
+sudo ./knock_knock.sh 192.168.0 80 8080 1337
 
 Ao executar, o script solicitará qual porta deve ser validada ao final da sequência (`open_port`). Certifique-se de que essa porta seja a última passada nos argumentos e na mesma ordem esperada pelo alvo.
 
